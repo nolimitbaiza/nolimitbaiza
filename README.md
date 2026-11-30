@@ -32,9 +32,9 @@ results for 175 teams across 68 seasons. A Python pipeline loads official result
 an Express API serves them, and teams are compared across eras by their share of the points.
 Mercedes won 8 straight titles from 2014 to 2021 with 33% of all points, against 19.5% for Red Bull.
 
-**[Live dashboard](https://nolimitbaiza.github.io/f1_constructor_performance_tracker/)** · Python · Pandas · DuckDB · PostgreSQL · Express · Chart.js
+**[Live dashboard](https://baizakisaev.com/pitwall/)** · Python · Pandas · DuckDB · PostgreSQL · Express · Chart.js
 
-[![Pitwall constructor dashboard](https://raw.githubusercontent.com/nolimitbaiza/f1_constructor_performance_tracker/master/docs/dashboard.png)](https://nolimitbaiza.github.io/f1_constructor_performance_tracker/)
+[![Pitwall constructor dashboard](https://raw.githubusercontent.com/nolimitbaiza/f1_constructor_performance_tracker/master/docs/dashboard.png)](https://baizakisaev.com/pitwall/)
 
 ## Writing
 
