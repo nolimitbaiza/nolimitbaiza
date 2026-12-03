@@ -18,8 +18,10 @@ energy, battery storage and data-driven decisions.
 ### [AI Grid Trader](https://github.com/nolimitbaiza/ai-grid-trader)
 
 A browser-based simulator of AI-driven battery trading on real 2025 electricity prices from
-California, Germany and South Australia. It weighs trading profit against battery wear, captures
-93–95% of the perfect-hindsight maximum, and models the project economics over 15 years.
+California, Texas, Germany and South Australia. Planning on a trained price forecast and counting
+battery wear, it earns 87–94% of the perfect-hindsight maximum from trading and grid services in
+California and Germany, and 59–70% in Texas and South Australia, where money comes from price
+spikes. It also models the project economics over 15 years.
 
 **[Live demo](https://baizakisaev.com/ai-grid-trader)** · [Case study](https://baizakisaev.com/ai-grid-trader-case-study) · JavaScript · Python · Plotly · Playwright · Docker
 
