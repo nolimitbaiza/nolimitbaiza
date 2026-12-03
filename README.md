@@ -3,7 +3,7 @@
 Computer science student at North American University in Houston, building software for renewable
 energy, battery storage and data-driven decisions.
 
-**Looking for a summer 2027 internship in energy software.**
+**Looking for New Grad Software Engineering positions, starting summer 2027.**
 
 [Website](https://baizakisaev.com) · [Résumé](https://baizakisaev.com/assets/Baizak-Isaev-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/baizakisaev/) · [Email](mailto:baizak@baizakisaev.com)
 
@@ -11,7 +11,7 @@ energy, battery storage and data-driven decisions.
 
 - Studying for a BS in Computer Science, expected May 2027
 - Interested in energy markets, grid-scale batteries and practical data products
-- Looking for a summer 2027 internship; open to projects and collaborations
+- Looking for New Grad Software Engineering positions; open to projects and collaborations
 
 ## Featured projects
 
@@ -45,9 +45,9 @@ Mercedes won 8 straight titles from 2014 to 2021 with 33% of all points, against
 
 | Area | Technologies |
 |---|---|
-| Languages | Python, JavaScript, SQL, C++, Java, HTML, CSS |
+| Languages | Python, JavaScript, SQL, HTML, CSS |
 | Data and machine learning | Pandas, NumPy, DuckDB, Matplotlib, Plotly, scikit-learn, TensorFlow |
-| Web | Django, Flask, React, Streamlit, Node.js |
+| Web | React, Streamlit, Node.js |
 | Databases | PostgreSQL, MySQL |
 | Tools | Git, GitHub Actions, Docker, Playwright, PyTest, Jupyter, VS Code |
 
