@@ -48,9 +48,9 @@ Mercedes won 8 straight titles from 2014 to 2021 with 33% of all points, against
 | Area | Technologies |
 |---|---|
 | Languages | Python, JavaScript, SQL, HTML, CSS |
-| Data and machine learning | Pandas, NumPy, DuckDB, Matplotlib, Plotly, scikit-learn, TensorFlow |
+| Data and machine learning | Pandas, NumPy, DuckDB, Matplotlib, Plotly, scikit-learn |
 | Web | React, Streamlit, Node.js |
-| Databases | PostgreSQL, MySQL |
+| Databases | PostgreSQL |
 | Tools | Git, GitHub Actions, Docker, Playwright, PyTest, Jupyter, VS Code |
 
 ---
